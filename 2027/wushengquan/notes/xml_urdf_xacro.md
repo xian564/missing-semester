@@ -1,10 +1,5 @@
 # XML / URDF / xacro
 
-## 0. 一句话
-> XML 是树形数据格式；URDF 用它描述机器人的 link/joint；xacro 用属性和宏
-> 把重复的 URDF 模板化；gazebo_ros_control 把 URDF 里的 transmission
-> 接到 ros_control 上。
-
 ## 1. 知识地图
 ```
 XML（语法）
